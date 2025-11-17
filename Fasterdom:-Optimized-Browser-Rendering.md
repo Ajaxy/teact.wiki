@@ -1,5 +1,7 @@
 [**Fasterdom**](https://github.com/Ajaxy/teact/tree/main/src/lib/fasterdom) is part of the [**Teact**](https://github.com/Ajaxy/teact) library, which is used as a foundation for [**Telegram Air**](https://web.telegram.org/a/get/mac.html) (Web A) and [**MyTonWallet**](https://mytonwallet.io/). It facilitates performance optimizations by properly leveraging the browser’s rendering cycle.
 
+This article outlines several best practices for maximizing browser rendering efficiency and main-thread performance to deliver smooth, highly responsive UI behavior.
+
 ### Why do we need Fasterdom?
 
 We can divide DOM operations into **mutations** and **measurements**. A mutation happens when you _change_ something in the DOM (such as assigning a class to an element), and a measurement happens when you _read_ something from it (such as element's `offsetWidth`). It is important to separate these operations from each other because of the underlying browser rendering cycle.
