@@ -10,7 +10,7 @@ The browser renders document updates in a cycle of animation frames, and there i
 
 [Forced reflows are bad](https://web.dev/avoid-large-complex-layouts-and-layout-thrashing/) (because the browser needs to recalculate layout and styles instead of leveraging computation cache), so the idea is to **avoid measurements after mutations** within a single animation frame.
 
-<img width="635" height="407" alt="Frame 1" src="https://github.com/user-attachments/assets/64eea825-fa6d-40ae-a970-5044ea72045d" /> |
+<img width="635" height="407" alt="Frame 1" src="https://github.com/user-attachments/assets/64eea825-fa6d-40ae-a970-5044ea72045d" />⠀
 
 Web frameworks such as React or Teact already respect this during virtual DOM operations. Still, there are cases when the developer needs to keep that in mind, particularly in component effects and event callbacks.
 
