@@ -2,4 +2,4 @@
 
 This article outlines several best practices for maximizing browser rendering efficiency and main-thread performance to deliver smooth, highly responsive UI behavior.
 
-→ **[Article Moved Here](https://github.com/Ajaxy/telegram-tt/wiki/Fasterdom:-Optimized-Browser-Rendering)**
+→ **[Article Moved Here](https://telegra.ph/Fasterdom-Optimized-Browser-Rendering-11-17)**
