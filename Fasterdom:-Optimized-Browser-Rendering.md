@@ -2,4 +2,4 @@
 
 This article outlines several best practices for maximizing browser rendering efficiency and main-thread performance to deliver smooth, highly responsive UI behavior.
 
-→ **[Article Moved Here](https://ajaxy.github.io/teact/fasterdom/)**
+→ **[Article Moved Here](https://ajaxy.github.io/teact/Fasterdom-Optimized-Browser-Rendering/)**
